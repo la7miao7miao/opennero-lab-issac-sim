@@ -1,0 +1,161 @@
+{
+  "coordinate_frame_description": {
+    "bracket_frame": "Origin on NERO \u00d857 cylinder centerline at front of saddle (Y=0); +X lateral, +Y rear toward wrist, +Z radial up",
+    "open_nero_gripper_base_frame": "X_gb=+Z_b, Y_gb=-X_b, Z_gb=(46.0 - Y_b) mm (mated to Z_gb=46.0 mm boss rear face)"
+  },
+  "frames_mm": {
+    "gripper_front_origin": {
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "gripper_rear_flange": {
+      "xyz": [
+        0.0,
+        48.0,
+        0.0
+      ]
+    },
+    "d405_mount_center": {
+      "xyz": [
+        0.0,
+        27.4756,
+        72.6732
+      ]
+    },
+    "d405_front_glass_center": {
+      "xyz": [
+        0.0,
+        5.8626,
+        64.8068
+      ]
+    },
+    "d405_optical_center": {
+      "xyz": [
+        0.0,
+        9.4335,
+        66.1065
+      ]
+    }
+  },
+  "frames_m": {
+    "gripper_front_origin": {
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "gripper_rear_flange": {
+      "xyz": [
+        0.0,
+        0.048,
+        0.0
+      ]
+    },
+    "d405_mount_center": {
+      "xyz": [
+        0.0,
+        0.027476,
+        0.072673
+      ],
+      "usd_cam_quat_wxyz": [
+        -0.0,
+        0.0,
+        0.5735764,
+        0.819152
+      ]
+    },
+    "d405_optical_center": {
+      "xyz": [
+        0.0,
+        0.009433,
+        0.066106
+      ],
+      "usd_cam_quat_wxyz": [
+        -0.0,
+        0.0,
+        0.5735764,
+        0.819152
+      ],
+      "ros_optical_quat_wxyz": [
+        0.0,
+        -0.0,
+        0.819152,
+        -0.5735764
+      ]
+    }
+  },
+  "open_nero_gripper_base_relative_m": {
+    "bracket_origin_in_gripper_base": {
+      "xyz": [
+        0.0,
+        0.0,
+        0.046
+      ],
+      "quat_wxyz": [
+        -0.5,
+        0.5,
+        -0.5,
+        0.5
+      ]
+    },
+    "d405_optical_center_in_gripper_base": {
+      "xyz": [
+        0.066106,
+        -0.0,
+        0.036567
+      ],
+      "usd_cam_quat_wxyz": [
+        0.1227878,
+        0.6963642,
+        0.6963642,
+        0.1227878
+      ],
+      "ros_optical_quat_wxyz": [
+        0.6963642,
+        -0.1227878,
+        -0.1227878,
+        0.6963642
+      ]
+    }
+  },
+  "verification": {
+    "num_solids": 1,
+    "is_valid": true,
+    "is_closed": true,
+    "volume_mm3": 28113.325,
+    "bbox_mm": {
+      "x": [
+        -30.665,
+        30.665
+      ],
+      "y": [
+        -0.0,
+        48.0
+      ],
+      "z": [
+        11.5,
+        95.057
+      ]
+    },
+    "intersections_mm3": {
+      "d405_collision_vol": 0.0,
+      "gripper_collision_vol": 0.0,
+      "front_wrench_window_collision_vol": 0.0,
+      "usb_left_collision_vol": 0.0,
+      "usb_right_collision_vol": 0.0,
+      "d405_allen_key_collision_vol": 0.0
+    },
+    "clearances_mm": {
+      "d405_zmin_above_lug_top": 5.073,
+      "d405_zmin": 45.073,
+      "d405_ymax": 34.658,
+      "usb_left_min_dist": 1.0,
+      "usb_right_min_dist": 1.0
+    },
+    "live_parametric_recompute_test": "PASSED"
+  }
+}

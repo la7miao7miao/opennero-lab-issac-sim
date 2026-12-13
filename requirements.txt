@@ -1,0 +1,6 @@
+# Core Python dependencies.
+# Isaac Sim (isaacsim) and OpenUSD (pxr) are provided by your NVIDIA Isaac Sim
+# Python environment (e.g. Isaac Sim 5.x/6.x), or install `usd-core` for
+# static USD inspection/export without Isaac Sim.
+numpy>=1.24
+pillow>=10.0
